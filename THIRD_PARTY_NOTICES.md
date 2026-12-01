@@ -978,7 +978,7 @@ Dependencies retain their respective licences.
 - ctranslate2 4.9.0: MIT
 - av 19.0.2: BSD-3-Clause
 - onnxruntime 1.23.2: MIT License
-- tokenizers 0.23.3: Requires manual review
+- tokenizers 0.23.3: Apache Software License (package metadata classifier)
 - huggingface-hub 2.4.0: Apache-2.0
 
 FFmpeg and model weights are obtained separately and retain their respective licences.
